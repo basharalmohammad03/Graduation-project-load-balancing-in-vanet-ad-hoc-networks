@@ -1,0 +1,18 @@
+cd ~/sumo-map
+
+# تحويل FCD إلى mobility.tcl باستخدام traceExporter.py
+python3 /usr/share/sumo/tools/traceExporter.py \
+    --fcd-input test_fcd.xml \
+    --ns2mobility-output mobility_test.tcl
+
+
+
+python3 /home/rahaf/sumo/sumo-1.19.0/tools/traceExporter.py \
+    --fcd-input test_fcd.xml \
+    --ns2mobility-output mobility_test.tcl
+
+cp mobility_test.tcl ~/ns-allinone-3.37/ns-3.37/scratch/
+
+static const std::string MOBILITY_FILE = "scratch/mobility_test.tcl";
+static const uint32_t VEHICLE_COUNT = 10;
+

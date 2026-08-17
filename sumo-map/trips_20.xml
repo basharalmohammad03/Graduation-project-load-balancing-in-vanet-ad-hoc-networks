@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-06-19 04:41:16.216365 by randomTrips.py v1_19_0+0000-baa66a0f364
+<configuration>
+    <net-file value="bologna_500.net.xml"/>
+    <output-trip-file value="trips_20.xml"/>
+    <end value="60.0"/>
+    <period value="0.9"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <trip id="0" depart="0.00" from="30007822#0" to="-23271660"/>
+    <trip id="1" depart="0.90" from="1424190006#0" to="1228467736#1"/>
+    <trip id="2" depart="1.80" from="32210317#0" to="31826010#0"/>
+    <trip id="3" depart="2.70" from="619534527#0" to="-32210317#0"/>
+    <trip id="4" depart="3.60" from="23218488#1" to="-238688596#0"/>
+    <trip id="5" depart="4.50" from="119625528" to="23276403#1"/>
+    <trip id="6" depart="5.40" from="-23189473#3" to="119625528"/>
+    <trip id="7" depart="6.30" from="30007822#1" to="238688553#2"/>
+    <trip id="8" depart="7.20" from="119625528" to="239393663"/>
+    <trip id="9" depart="8.10" from="455333839#0" to="-23189473#0"/>
+    <trip id="10" depart="9.00" from="455333839#0" to="32210009#0"/>
+    <trip id="11" depart="9.90" from="23184464#0" to="11480374#2"/>
+    <trip id="12" depart="10.80" from="897095372#1" to="23189293#0"/>
+    <trip id="13" depart="11.70" from="-30007822#0" to="-32241968#1"/>
+    <trip id="14" depart="12.60" from="455333846" to="260478261"/>
+    <trip id="15" depart="13.50" from="455333839#0" to="32210317#0"/>
+    <trip id="16" depart="14.40" from="238688553#1" to="95408281#3"/>
+    <trip id="17" depart="15.30" from="23189427#1" to="238688553#2"/>
+    <trip id="18" depart="16.20" from="455333839#2" to="260898977#1"/>
+    <trip id="19" depart="17.10" from="455333847#1" to="238688596#2"/>
+    <trip id="20" depart="18.00" from="32210113#0" to="-238688596#2"/>
+    <trip id="21" depart="18.90" from="1217721982#0" to="1424190006#4"/>
+    <trip id="22" depart="19.80" from="-238688596#3" to="1257418755#0"/>
+    <trip id="23" depart="20.70" from="-30007822#1" to="1424190006#3"/>
+    <trip id="24" depart="21.60" from="30007822#0" to="23189427#1"/>
+    <trip id="25" depart="22.50" from="23189427#0" to="1217721982#0"/>
+    <trip id="26" depart="23.40" from="1371158207#0" to="845481898#1"/>
+    <trip id="27" depart="24.30" from="30007822#1" to="260898977#0"/>
+    <trip id="28" depart="25.20" from="11480374#2" to="32210317#0"/>
+    <trip id="29" depart="26.10" from="-82544186#1" to="23189473#3"/>
+    <trip id="30" depart="27.00" from="963609087#1" to="260898977#3"/>
+    <trip id="31" depart="27.90" from="238688596#0" to="31826010#1"/>
+    <trip id="32" depart="28.80" from="455333846" to="32242377#1"/>
+    <trip id="33" depart="29.70" from="1217721982#0" to="-238688596#0"/>
+    <trip id="34" depart="30.60" from="148845127#1" to="1424190006#2"/>
+    <trip id="35" depart="31.50" from="1185596551" to="897095372#1"/>
+    <trip id="36" depart="32.40" from="455333851" to="148845127#3"/>
+    <trip id="37" depart="33.30" from="30326493" to="23218488#1"/>
+    <trip id="38" depart="34.20" from="800467895#0" to="23271701#3"/>
+    <trip id="39" depart="35.10" from="1371158207#0" to="1424190006#0"/>
+    <trip id="40" depart="36.00" from="238688596#0" to="1424190006#1"/>
+    <trip id="41" depart="36.90" from="239393663" to="799404153"/>
+    <trip id="42" depart="37.80" from="23189473#2" to="1228467736#1"/>
+    <trip id="43" depart="38.70" from="963609087#3" to="23297041"/>
+    <trip id="44" depart="39.60" from="-30007822#0" to="-238688596#2"/>
+    <trip id="45" depart="40.50" from="-32210317#0" to="260898977#2"/>
+    <trip id="46" depart="41.40" from="32871455" to="23218804"/>
+    <trip id="47" depart="42.30" from="-238688596#2" to="23189473#3"/>
+    <trip id="48" depart="43.20" from="963609087#3" to="238688553#0"/>
+    <trip id="49" depart="44.10" from="95408281#1" to="455333847#0"/>
+    <trip id="50" depart="45.00" from="-23189473#2" to="32210113#3"/>
+    <trip id="51" depart="45.90" from="31826010#1" to="238688553#1"/>
+    <trip id="52" depart="46.80" from="1371158207#0" to="30007822#0"/>
+    <trip id="53" depart="47.70" from="-32210317#0" to="23271629#1"/>
+    <trip id="54" depart="48.60" from="23271629#1" to="95408276#1"/>
+    <trip id="55" depart="49.50" from="455333851" to="1424190006#2"/>
+    <trip id="56" depart="50.40" from="23276403#0" to="11480374#6"/>
+    <trip id="57" depart="51.30" from="800467895#0" to="455333847#1"/>
+    <trip id="58" depart="52.20" from="1424190006#3" to="260898977#3"/>
+    <trip id="59" depart="53.10" from="260898977#1" to="11480374#2"/>
+    <trip id="60" depart="54.00" from="32241968#2" to="238688553#1"/>
+    <trip id="61" depart="54.90" from="32242381" to="238688553#0"/>
+    <trip id="62" depart="55.80" from="-1098811210" to="23184464#0"/>
+    <trip id="63" depart="56.70" from="-23189473#3" to="82544186#0"/>
+    <trip id="64" depart="57.60" from="455333851" to="455333839#1"/>
+    <trip id="65" depart="58.50" from="1424190006#4" to="-260478261"/>
+    <trip id="66" depart="59.40" from="455333851" to="897095372#1"/>
+</routes>

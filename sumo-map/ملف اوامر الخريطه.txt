@@ -1,0 +1,42 @@
+
+
+
+
+ الخطوة 1: تثبيت أداة القص Osmosis (إذا لم تكن مثبتة)
+
+```bash
+sudo apt-get install osmosis
+
+```
+
+ الخطوة 2: أمر قص الخريطة لأبعاد 500×500 متر تماماً
+
+سنأخذ الإحداثيات المركزية ونطبقها مباشرة على ملفكِ `map-bologna.osm` لتوليد ملف جديد مقصوص ومثالي باسم `map_500x500.osm`:
+
+```bash
+osmosis --read-xml file="map-bologna.osm" --bounding-box top=44.4971 bottom=44.4908 left=11.3451 right=11.3539 --write-xml file="map_500x500.osm"
+
+```
+
+---
+
+ الخطوة 3: تحويل الملف المقصوص إلى شبكة طرق لمحاكي SUMO
+
+الآن نأخذ الملف الناتج الجديد `map_500x500.osm` ونحوله إلى شبكة طرق مجهزة ومحسّنة للمحاكاة عبر أداة `netconvert`:
+
+```bash
+netconvert --osm-files map_500x500.osm -o bologna_500.net.xml --geometry.remove --ramps.guess --junctions.join --tls.guess-signals --tls.discard-simple --tls.join
+
+```
+
+---
+
+ الخطوة 4: توليد مسارات وحركة السيارات العشوائية (Traffic)
+
+باستخدام شبكة الطرق الناتجة `bologna_500.net.xml`، سنقوم بتوليد ملف حركة المركبات `bologna_500.rou.xml` الذي يحتوي على الرحلات والسيارات اللازمة لاختبار البروتوكول:
+
+```bash
+python3 $SUMO_HOME/tools/randomTrips.py -n bologna_500.net.xml -e 3600 -l --route-file bologna_500.rou.xml
+
+```
+

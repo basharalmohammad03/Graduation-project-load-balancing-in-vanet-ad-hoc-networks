@@ -1,0 +1,75 @@
+
+
+ 1. تأكد إنو ملف الخريطة موجود
+```bash
+cd ~/sumo-map
+ls *.net.xml
+```
+المفروض يظهرلك `bologna_500.net.xml` أو `bologna_500_connected.net.xml`.
+
+---
+
+ 2. توليد رحلات عشوائية (Random Trips)
+استخدم أداة `randomTrips.py` الموجودة مع SUMO:
+
+```bash
+python3 /home/rahaf/sumo/sumo-1.19.0/tools/randomTrips.py \
+    -n bologna_500.net.xml \
+    -r bologna_500_trips.rou.xml \
+    --period 1 \
+    --flows 10
+```
+هذا الأمر بيولّد 10 سيارات (اختبارية).
+
+> **إذا ظهر خطأ** بسبب الشبكة، استخدم `--fringe-factor 100`:
+> ```bash
+> python3 /usr/share/sumo/tools/randomTrips.py \
+>     -n bologna_500.net.xml \
+>     -r bologna_500_trips.rou.xml \
+>     --period 1 \
+>     --flows 10 \
+>     --fringe-factor 100
+> ```
+
+---
+
+ 3. حول الرحلات إلى مسارات (Routes)
+استخدم أداة `duarouter` عشان تحول ملف الرحلات إلى ملف مسارات فعلي:
+
+```bash
+duarouter -n bologna_500.net.xml -r bologna_500_trips.rou.xml -o bologna_500_routes.rou.xml --ignore-errors
+```
+
+---
+
+4. أنشئ ملف تهيئة لتشغيل المحاكاة
+أنشئ ملف `test.sumocfg`:
+
+```bash
+nano test.sumocfg
+```
+
+والصق فيه:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <input>
+        <net-file value="bologna_500.net.xml"/>
+        <route-files value="bologna_500_routes.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="100"/>
+    </time>
+</configuration>
+```
+
+---
+
+ 5. شغل المحاكاة في SUMO-GUI
+
+```bash
+sumo-gui -c test.sumocfg
+```
+
